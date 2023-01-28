@@ -1,0 +1,11 @@
+# ✔️ Github commit message convention style guide
+- **Add** : 기능에 대한 추가적인 작업
+- **Docs** : 문서의 수정
+- **Feature** : 새로운 기능 추가
+- **Fix** : 내용 변경(코드 변경)으로 인한 수정
+- **Refactor** : 코드의 리팩토링
+- **Remove** : 기능 제거
+- **Renamed** : 
+- **Setting** : 환경 세팅
+- **Test** : 테스트 코드 적용
+- **Update** : 버전 수정
