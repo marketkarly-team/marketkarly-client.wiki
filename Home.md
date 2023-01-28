@@ -7,7 +7,7 @@
 ### 1월
 |일|월|화|수|목|금|토|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|22|23|24|25|26|[27](https://github.com/marketkarly-team/marketkarly-client/wiki/23%EB%85%84-01%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|28|
+|22|23|24|25|26|[27](https://github.com/marketkarly-team/marketkarly-client/wiki/2023%EB%85%84-01%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|28|
 |29|30|31|||||
 
 ### 2월
