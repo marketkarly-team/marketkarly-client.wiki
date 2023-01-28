@@ -4,7 +4,8 @@
 <details>
 <summary>🗓️Daily Scrum</summary>
 <div markdown="1">
-
+  * {토글리스트의 content}
+  * {토글리스트의 content}
 </div>
 </details>
 
