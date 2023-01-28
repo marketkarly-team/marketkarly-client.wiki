@@ -27,4 +27,4 @@
 # Ground Rule
 - [git commit message convention](https://github.com/marketkarly-team/marketkarly-client/wiki/github-commit-message-convention)
 - [git flow branch strategy](https://github.com/marketkarly-team/marketkarly-client/wiki/git-flow-branch-%EC%A0%84%EB%9E%B5)
-- [coding convention]
+- [coding convention](https://github.com/marketkarly-team/marketkarly-client/wiki/coding-convention)
