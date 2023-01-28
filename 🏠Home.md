@@ -1,7 +1,7 @@
 # 🧑‍💻프로젝트의 구성원
 |[박재석](https://github.com/jaesukpark77)|[소 정](https://github.com/jeong-dev)|[이동경](https://github.com/realldk)|[이성령](https://github.com/sryung1225)|[함채원](https://github.com/chaewon0128)|
 |:-:|:-:|:-:|:-:|:-:|
-|<a href="https://github.com/jaesukpark77"><img src="https://github.com/jaesukpark77.png" width="100"></a>|<a href="https://github.com/jeong-dev"><img src="https://github.com/jeong-dev.png" width="100"></a>|<a href="https://github.com/realldk"><img src="https://github.com/realldk.png" width="100"></a>|<a href="https://github.com/sryung1225"><img src="https://github.com/sryung1225.png" width="100"></a>|<a href="https://github.com/chaewon0128"><img src="https://github.com/chaewon0128.png" width="100"></a>|
+|<a href="https://github.com/jaesukpark77" target="_blank"><img src="https://github.com/jaesukpark77.png" width="100"></a>|<a href="https://github.com/jeong-dev"><img src="https://github.com/jeong-dev.png" width="100"></a>|<a href="https://github.com/realldk"><img src="https://github.com/realldk.png" width="100"></a>|<a href="https://github.com/sryung1225"><img src="https://github.com/sryung1225.png" width="100"></a>|<a href="https://github.com/chaewon0128"><img src="https://github.com/chaewon0128.png" width="100"></a>|
 
 # 🗓️데일리 스크럼
 ### 1월
