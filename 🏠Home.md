@@ -1,5 +1,7 @@
 # 🧑‍💻프로젝트의 구성원
-
+|[박재석](https://github.com/jaesukpark77)|[소 정](https://github.com/jeong-dev)|[이동경](https://github.com/realldk)|[이성령](https://github.com/sryung1225)|[함채원](https://github.com/chaewon0128)|
+|:-:|:-:|:-:|:-:|:-:|
+||||||
 
 # 🗓️데일리 스크럼
 ### 1월
