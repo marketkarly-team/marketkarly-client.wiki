@@ -10,7 +10,7 @@
 <details>
 <summary>Weely Sprint Session</summary>
 <div markdown="1">
-
+  {* ㄴㅇㄴㅇ}
 </div>
 </details>
 <details>
