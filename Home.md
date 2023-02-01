@@ -28,4 +28,4 @@
 
 |Week1|Week2|
 |:-:|:-:|
-|1월 27일 - 2월 1일| 2월 2일 - 2월 9일 |
+|[1월 27일 - 2월 1일](https://github.com/marketkarly-team/marketkarly-client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)| 2월 2일 - 2월 9일 |
