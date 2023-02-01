@@ -13,7 +13,7 @@
 ### 2월
 |일|월|화|수|목|금|토|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-||||1|2|3|4|
+||||[1](https://github.com/marketkarly-team/marketkarly-client/wiki/2023%EB%85%84-02%EC%9B%94-01%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|2|3|4|
 |5|6|7|8|9|10|11|
 
 **MarketKarly는 2023년 1월 27일 ~ 2023년 2월 8일까지 진행이 되었습니다.**
