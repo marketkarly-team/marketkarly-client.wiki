@@ -1,4 +1,9 @@
 # ✅ Coding Convention
+### HTML/CSS
+- Use BEM convention for class name
+- 최대한 충돌을 피하기 위해 구체적인 class name을 작성
+
+### JS
 - var는 사용하지 않는다.
 - 선언한 표현식은 반드시 사용해야 한다.
 - 불필요한 반복문은 사용할 수 없다.
