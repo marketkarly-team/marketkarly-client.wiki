@@ -2,6 +2,7 @@
 ### HTML/CSS
 - Use BEM convention for class name
 - 최대한 충돌을 피하기 위해 구체적인 class name을 작성
+- validation 검사는 Chrome Web Developer extension 활용
 
 ### JS
 - var는 사용하지 않는다.
