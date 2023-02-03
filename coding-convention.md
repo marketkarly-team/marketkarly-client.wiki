@@ -23,5 +23,5 @@
 - alert, confirm, prompt는 사용을 권장하지 않는다.
 - console.log는 사용할 수 없다.
 
-###File Naming
+### File Naming
 - _만 이용한다.
