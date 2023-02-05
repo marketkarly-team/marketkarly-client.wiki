@@ -1,10 +1,10 @@
 # ✅ Coding Convention
-### HTML/CSS
+## HTML/CSS
 - Use BEM convention for class name
 - 최대한 충돌을 피하기 위해 구체적인 class name을 작성
 - validation 검사는 Chrome Web Developer extension 활용
 
-### JS
+## JS
 - var는 사용하지 않는다.
 - 선언한 표현식은 반드시 사용해야 한다.
 - 불필요한 반복문은 사용할 수 없다.
@@ -23,5 +23,8 @@
 - alert, confirm, prompt는 사용을 권장하지 않는다.
 - console.log는 사용할 수 없다.
 
-### File Naming
-- _만 이용한다.
+## File Naming Convention
+### HTML/CSS
+- Snake Case 활용
+### JS
+- Camel Case 활용
