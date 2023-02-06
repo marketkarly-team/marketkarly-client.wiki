@@ -1,7 +1,7 @@
 # Week2 스프린트 기간 목표
 - 박재석
   - product list filter 기능 구현
-  - 리뷰 및 후기 작
+  - 리뷰 및 후기 작성
   - 비동기 통신을 활용
 
 - 소 정
@@ -21,7 +21,7 @@
   - 회원가입 폼에서 입력 받은 데이터들을 json으로? 정보 받아내기
 
 - 함채원
-  - header : input 창 cleaer 버튼 생성, 고객센터
+  - header : input 창 clear 버튼 생성, 고객센터
   - aside 슬라이더 도전(aside - local storage)
   - product list cart 버튼 누르면 모달창 띄우기, 모달창 +누르면 금액 증가
 
