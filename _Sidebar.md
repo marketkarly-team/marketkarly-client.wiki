@@ -13,6 +13,7 @@
 - [02월 02일 목요일](https://github.com/marketkarly-team/marketkarly-client/wiki/2023%EB%85%84-02%EC%9B%94-02%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [02월 03일 금요일](https://github.com/marketkarly-team/marketkarly-client/wiki/2023%EB%85%84-02%EC%9B%94-03%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [02월 06일 월요일](https://github.com/marketkarly-team/marketkarly-client/wiki/2023%EB%85%84-02%EC%9B%94-06%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
+- [02월 07일 화요일](https://github.com/marketkarly-team/marketkarly-client/wiki/2023%EB%85%84-02%EC%9B%94-07%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 
 </div>
 </details>
