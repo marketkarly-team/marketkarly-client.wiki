@@ -24,7 +24,4 @@
 - console.log는 사용할 수 없다.
 
 ## File Naming Convention
-### HTML/CSS
-- Snake Case 활용
-### JS
-- Kebeb Case 활용
+- Snake Case 활용 : 단어 사이를 `_` 언더바를 이용해 잇는다.
