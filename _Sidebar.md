@@ -33,6 +33,7 @@
 <div markdown="1">
 
 - [Week1](https://github.com/marketkarly-team/marketkarly-client/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+- [Week2](https://github.com/marketkarly-team/marketkarly-client/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
 </div>
 </details>
