@@ -1,6 +1,6 @@
 # ✅ Coding Convention
 ## HTML/CSS
-- Use BEM convention for class name
+- Use BEM convention for class name (+Kebab Case)
 - 최대한 충돌을 피하기 위해 구체적인 class name을 작성
 - validation 검사는 Chrome Web Developer extension 활용
 
@@ -27,4 +27,4 @@
 ### HTML/CSS
 - Snake Case 활용
 ### JS
-- Camel Case 활용
+- Kebeb Case 활용
